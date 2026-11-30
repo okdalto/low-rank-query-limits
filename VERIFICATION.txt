@@ -1,0 +1,23 @@
+2026-11-30 03:22:20 UTC
+Linux aarch64
+Lean (version 4.24.0, aarch64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Lake version 5.0.0-src+797c613 (Lean version 4.24.0)
+f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+$ lake clean fixed_center && lake build
+✔ [3250/3261] Built LowRank.GaussianLaw (1.2s)
+✔ [3251/3261] Built LowRank.Identifiability (1.9s)
+✔ [3252/3261] Built LowRank.GaussianUpper (1.5s)
+✔ [3253/3261] Built LowRank.SmoothedDerivative (1.8s)
+✔ [3254/3261] Built LowRank.Obstruction (1.0s)
+✔ [3255/3261] Built LowRank.DeterminantMoment (3.3s)
+✔ [3256/3261] Built LowRank.Cutoff (1.3s)
+✔ [3257/3261] Built LowRank.FixedCenter (1.3s)
+✔ [3258/3261] Built LowRank.Normalization (1.3s)
+✔ [3259/3261] Built LowRank.OffAxis (1.7s)
+ℹ [3260/3261] Built LowRank (5.8s)
+info: LowRank.lean:19:0: LowRank.arbitrary_center_gaussian_cutoff passed the axiom audit: [propext, Classical.choice, Quot.sound]
+info: LowRank.lean:19:0: LowRank.Obstruction.exists_gaussian_obstruction passed the axiom audit: [propext, Classical.choice, Quot.sound]
+info: LowRank.lean:19:0: LowRank.hasDerivAt_smoothed passed the axiom audit: [propext, Classical.choice, Quot.sound]
+info: LowRank.lean:19:0: LowRank.normalized_witness_magnitude passed the axiom audit: [propext, Classical.choice, Quot.sound]
+info: LowRank.lean:19:0: LowRank.normalized_witness_gradient passed the axiom audit: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3261 jobs).
